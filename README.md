@@ -62,3 +62,4 @@ Learn the Spectral Filter first and map its cutoff to a mod wheel from day one. 
 Air Music Tech Loom 2 is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour can differ between plugin versions and hosts.
 
 <!-- m:655ce6a9f9 -->
+
